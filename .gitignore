@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# 仿真输出（运行 Gemini.py 会自动生成，无需入库）
+*.csv
