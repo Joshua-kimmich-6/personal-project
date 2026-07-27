@@ -24,7 +24,7 @@
 
 ```
 .
-├── Gemini.py          # 主程序：A* 全局 + State-Lattice 局部规划 + 滚动时域仿真（输出轨迹 CSV）
+├── AUV路径规划.py          # 主程序：A* 全局 + State-Lattice 局部规划 + 滚动时域仿真（输出轨迹 CSV）
 ├── 读取数据画图.py     # 读取 CSV → 3D 避障姿态热力图（auv_trajectory.png）
 ├── auv_trajectory.png # 3D 避障姿态热力图（README 主图）
 └── README.md
@@ -37,7 +37,7 @@
 pip install numpy pandas matplotlib
 
 # 2. 运行主规划器（输出 AUV 轨迹 CSV）
-python Gemini.py
+python AUV路径规划.py
 
 # 3. 绘制 3D 避障姿态热力图
 python 读取数据画图.py
